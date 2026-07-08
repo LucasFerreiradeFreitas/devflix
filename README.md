@@ -55,9 +55,9 @@ Certifique-se de que os arquivos `index.html` e `script.js` estão no mesmo dire
 
 Abra o arquivo `index.html` em qualquer navegador web moderno. A lógica do JavaScript será carregada automaticamente.
 
-**(Opcional)** Pode testar o projeto ao vivo acessando este link:
+**Pode testar o projeto ao vivo acessando este link:**
 
-> **GitHub Pages:** _Inserir o link do GitHub Pages aqui depois de publicar._
+> **GitHub Pages:** (https://lucasferreiradefreitas.github.io/devflix/)
 
 ---
 
